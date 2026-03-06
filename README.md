@@ -6,6 +6,8 @@ Real-time streaming audio generation for [Qwen3-TTS](https://github.com/QwenLM/Q
 
 From [dffdeeq/Qwen3-TTS-streaming](https://github.com/dffdeeq/Qwen3-TTS-streaming):
 - `stream_generate_voice_clone()` - streaming with voice cloning
+- `stream_generate_custom_voice()` - streaming with built-in speakers
+- `stream_generate_voice_design()` - streaming with natural-language voice design prompts
 - `stream_generate_pcm()` - real-time PCM audio streaming
 - `torch.compile` + CUDA graphs optimization
 
@@ -30,6 +32,11 @@ pip install -e .
 ```
 
 ## Usage
+
+Available high-level streaming wrappers:
+- Base / VoiceClone: `stream_generate_voice_clone()`
+- CustomVoice: `stream_generate_custom_voice()`
+- VoiceDesign: `stream_generate_voice_design()`
 
 ```python
 import torch
